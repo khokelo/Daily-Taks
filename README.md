@@ -1,6 +1,15 @@
-# myapp
-
+ASESSMEN 2
+ 
 A new Flutter project.
+Muhamad Kaisar Hudayef
+Daily Taks
+denga  fitur:
+Login Page
+• Light/Dark Mode
+• CRUD Data dengan SQLite
+• Simpan Data Terakhir dengan SharedPreferences
+• List In-Memory untuk UI
+• UI dengan Widget Dasar Flutter
 
 ## Getting Started
 
